@@ -6,10 +6,10 @@ Status values: Proposed → Accepted / Rejected → Superseded by D-xxx.
 
 ---
 
-## D-007: Anyone can take a Level 2 review
+## D-007: Any teammate can take a Level 2 review
 - **Date:** 2026-11-16 · **Status:** Accepted · **Owner:** Chanyoung (TL) · Supersedes the reviewer-assignment part of D-006
 
-**Decision:** The TL no longer assigns Level 2 reviewers. Any teammate except the author, the TL, and the Collaborator can take a Level 2 review. The reviewer first reacts with 👀 on the PR to claim it.
+**Decision:** The TL no longer assigns Level 2 reviewers. Any teammate except the author, the TL, and the Collaborator can take a Level 2 review.
 **Why:** Reviewers can start as soon as a PR opens, without waiting for an assignment.
 **Unchanged from D-006:** Level 2 reviewers never click Approve. They end the review with `Level 2: OK`. Only the TL or the Collaborator approves and merges.
 **Note:** The one-time assignment for PRs #1–#11 (SCRUM-38) still applies to those PRs.

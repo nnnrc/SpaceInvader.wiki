@@ -58,7 +58,7 @@ The Level 3 reviewer reacts with 👀 on the PR when they start, so the same PR 
 - **Only the TL or the Collaborator clicks Approve**, at Level 3, right before merging. Teammates use Comment or Request changes.
 - A Level 2 review ends with the line `Level 2: OK` once everything looks good. Level 3 starts only after that line.
 - Level 3 needs only **one** approval: from the TL **or** the Collaborator, not both.
-- Any teammate (not the author, TL, or Collaborator) can take a Level 2 review. Before you start, react with 👀 on the PR so that two people don't review the same PR.
+- Any teammate (not the author, TL, or Collaborator) can take a Level 2 review.
 - Try to spread reviews, so that every teammate reviews at least once each sprint.
 - Only the TL or the Collaborator merges into `main`.
 
