@@ -23,7 +23,7 @@ See [Roles & Ownership](Roles-and-Ownership#3-level-process) for the full rules.
 | Level | Who | Action |
 | --- | --- | --- |
 | 1. Push & PR | Author (teammate) | Open the PR, make sure CI is green, and request one Level 2 reviewer |
-| 2. Peer review | The teammate assigned by the TL (not the author, TL, or Collaborator) | Review the code and run the game, then submit **Comment** or **Request changes** and end with `Level 2: OK`. **Never Approve.** |
+| 2. Peer review | Any teammate except the author, TL, and Collaborator. Claim the PR with 👀 first. | Review the code and run the game, then submit **Comment** or **Request changes** and end with `Level 2: OK`. **Never Approve.** |
 | 3. Last review | **One** of the TL or the Collaborator | Final check, then **Approve** and squash merge |
 
 - Level 3 starts only after the Level 2 reviewer posts `Level 2: OK`. Shared files or code structure go to the Collaborator, and everything else goes to the TL.

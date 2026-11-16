@@ -43,7 +43,7 @@ The TL and the Collaborator don't take code tasks. All implementation is done by
 | Level | Who | What | Done when |
 | --- | --- | --- | --- |
 | 1. Push & PR | Teammate (author) | Branch `feature/SCRUM-n-…`, open a PR with the template filled in | CI is green and a Level 2 reviewer is requested |
-| 2. Peer review | The teammate assigned by the TL (not the author, TL, or Collaborator) | Review the code and run the game, then submit **Comment** or **Request changes**. **Never Approve.** | The reviewer posted `Level 2: OK` and all comments are resolved |
+| 2. Peer review | Any teammate except the author, TL, and Collaborator | Review the code and run the game, then submit **Comment** or **Request changes**. **Never Approve.** | The reviewer posted `Level 2: OK` and all comments are resolved |
 | 3. Last review & file management | **One** of the TL or the Collaborator | Final check, then **Approve** and squash merge, delete the branch, resolve cross-PR conflicts | Approved and merged, and the Jira issue moves to Done |
 
 ### Who takes Level 3
@@ -58,7 +58,8 @@ The Level 3 reviewer reacts with 👀 on the PR when they start, so the same PR 
 - **Only the TL or the Collaborator clicks Approve**, at Level 3, right before merging. Teammates use Comment or Request changes.
 - A Level 2 review ends with the line `Level 2: OK` once everything looks good. Level 3 starts only after that line.
 - Level 3 needs only **one** approval: from the TL **or** the Collaborator, not both.
-- The TL assigns Level 2 reviewers, so no PR is skipped and nobody has to guess what to review. Every teammate reviews in each sprint.
+- Any teammate (not the author, TL, or Collaborator) can take a Level 2 review. Before you start, react with 👀 on the PR so that two people don't review the same PR.
+- Try to spread reviews, so that every teammate reviews at least once each sprint.
 - Only the TL or the Collaborator merges into `main`.
 
 ## Responsibility matrix
