@@ -21,15 +21,6 @@ Jira issue (P1–P5)
             └─ Level 3  TL or Collaborator: Approve → squash merge → Jira Done
 ```
 
-## Current sprint
-**Sprint 1 (2026-11-12 to 2026-11-16): Set up the team process.**
-Goal: apply P1–P5 to every issue, start the 3-level review on all open PRs, and publish this wiki.
-
-| Priority | Open items |
-| --- | --- |
-| P1 | SCRUM-38 Assign Level 2 reviewers · SCRUM-39 Branch protection and CODEOWNERS |
-| P2 | 10 feature PRs in review · SCRUM-31 Freeze timers while paused · SCRUM-40 Wiki · SCRUM-41 PR template |
-
 ## Pages
 | Area | Pages |
 | --- | --- |
