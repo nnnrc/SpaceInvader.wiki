@@ -9,8 +9,7 @@ Owns **how we collaborate**.
 - Designs and maintains the collaboration system: Jira, GitHub rules, Slack channels, the Wiki.
 - Manages tasks: sets the sprint goal and sprint scope, confirms P1–P5 priority, assigns Jira issues, and tracks progress.
 - Performs the **last review (Level 3)** and merges PRs.
-- Keeps records: Sprint Log, Decision Log, Meeting Notes.
-- Decides when the team can't agree, and records the decision.
+- Decides when the team can't agree.
 
 ### Collaborator: Sihoon Kim ([@nnnrc](https://github.com/nnnrc))
 Owns **the code side of the project**.

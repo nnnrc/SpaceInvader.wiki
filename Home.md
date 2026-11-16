@@ -1,7 +1,7 @@
 # Team Chanyoung · Space Invaders (Final Project)
 
 CSE2024 Software Development Practices · 2026-2 · Section 24592.
-The final project is graded on **how we work together as a team**. This wiki holds our rules, and the records that show we followed them.
+The final project is graded on **how we work together as a team**. This wiki holds our team rules and how-to guides.
 
 **Start here:** Read the [Working Agreement](Working-Agreement), then the [Priority Guide (P1–P5)](Priority-Guide) and [Roles & Ownership](Roles-and-Ownership).
 
