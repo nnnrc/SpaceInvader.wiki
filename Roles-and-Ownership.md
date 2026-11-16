@@ -52,7 +52,7 @@ The TL and the Collaborator don't take code tasks. All implementation is done by
 | Shared files (`engine/Core`, `screen/GameScreen`, `build.gradle`, `.github/`) or code structure | Collaborator (Sihoon) |
 | Anything else | TL (Chanyoung) |
 
-The Level 3 reviewer reacts with 👀 on the PR when they start, so the same PR isn't reviewed twice. If the assigned person is unavailable for more than 24 h, the other one takes over.
+If the Level 3 reviewer for a PR is unavailable for more than 24 h, the other one takes over.
 
 ### Rules
 - **Only the TL or the Collaborator clicks Approve**, at Level 3, right before merging. Teammates use Comment or Request changes.
