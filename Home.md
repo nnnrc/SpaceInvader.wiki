@@ -17,8 +17,8 @@ The final project is graded on **how we work together as a team**. This wiki hol
 ```
 Jira issue (P1–P5)
   └─ Level 1  Teammate: branch feature/SCRUM-n-… → PR
-       └─ Level 2  Peer review: one teammate approves
-            └─ Level 3  TL or Collaborator: last review → squash merge → Jira Done
+       └─ Level 2  Peer review: assigned teammate comments → "Level 2: OK" (no Approve)
+            └─ Level 3  TL or Collaborator: Approve → squash merge → Jira Done
 ```
 
 ## Current sprint

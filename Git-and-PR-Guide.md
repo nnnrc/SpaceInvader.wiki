@@ -23,13 +23,14 @@ See [Roles & Ownership](Roles-and-Ownership#3-level-process) for the full rules.
 | Level | Who | Action |
 | --- | --- | --- |
 | 1. Push & PR | Author (teammate) | Open the PR, make sure CI is green, and request one Level 2 reviewer |
-| 2. Peer review | One teammate (not the author, TL, or Collaborator) | Review the code, run the game, approve or request changes |
-| 3. Last review | **One** of the TL or the Collaborator | Final check and merge |
+| 2. Peer review | The teammate assigned by the TL (not the author, TL, or Collaborator) | Review the code and run the game, then submit **Comment** or **Request changes** and end with `Level 2: OK`. **Never Approve.** |
+| 3. Last review | **One** of the TL or the Collaborator | Final check, then **Approve** and squash merge |
 
-- Request Level 3 only after the Level 2 approval. Shared files or code structure go to the Collaborator, and everything else goes to the TL.
+- Level 3 starts only after the Level 2 reviewer posts `Level 2: OK`. Shared files or code structure go to the Collaborator, and everything else goes to the TL.
 - Give the first review within 24 h (within 2 h for P1).
-- Never approve without at least one meaningful comment. Prefix optional style remarks with `nit:`.
-- Resolve all conversations before merging. A "Changes requested" review blocks Level 3 until the reviewer approves.
+- Every review includes at least one meaningful comment. Prefix optional style remarks with `nit:`.
+- **Only the TL or the Collaborator clicks Approve.** If a teammate approves by mistake, the TL counts it as a Level 2 review only, never as the final approval.
+- Resolve all conversations before merging. A "Changes requested" review blocks Level 3 until the reviewer checks the fix and posts `Level 2: OK`.
 
 ## Merge
 - **Only the TL or the Collaborator merges** into `main`, as part of Level 3.
@@ -37,10 +38,10 @@ See [Roles & Ownership](Roles-and-Ownership#3-level-process) for the full rules.
 - To resolve conflicts, the author merges `main` into their branch, builds, runs the game, and then pushes. The Collaborator coordinates conflicts between several PRs.
 
 ## Branch protection settings (Collaborator)
-- Require a pull request with **2 approvals** (Level 2 + Level 3), and dismiss stale approvals on new commits.
+- Require a pull request with **1 approval** (Level 3), and dismiss stale approvals on new commits.
 - Require review from Code Owners. `.github/CODEOWNERS` contains `* @leechanyoung0710 @nnnrc`.
 - Require the `Java 17 Gradle build` status checks to pass.
 - Require conversation resolution.
 - Block force pushes and deletions.
 
-> GitHub can't enforce "the TL and the Collaborator must not both approve," and on a personal-account repository it can't restrict who presses Merge. Both are team rules.
+> Code Owner review means the one required approval must come from the TL or the Collaborator. GitHub can't stop a teammate from clicking Approve, and on a personal-account repository it can't restrict who presses Merge. Both are team rules.

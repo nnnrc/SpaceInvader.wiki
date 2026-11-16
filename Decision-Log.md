@@ -6,8 +6,23 @@ Status values: Proposed → Accepted / Rejected → Superseded by D-xxx.
 
 ---
 
+## D-006: Only the TL or the Collaborator approves PRs
+- **Date:** 2026-11-16 · **Status:** Accepted · **Owner:** Chanyoung (TL) · Supersedes the approval part of D-002 and D-005
+
+**Context:** If anyone may approve any PR, it's unclear whether a teammate's approval means "reviewed" or "ready to merge," and members are unsure which PRs to review.
+**Decision:**
+- The TL assigns one Level 2 reviewer per PR.
+- Level 2 reviewers submit **Comment** or **Request changes** only, and end with `Level 2: OK` when everything is fine.
+- Only the TL or the Collaborator clicks **Approve**, at Level 3, and then merges.
+- Branch protection requires 1 approval plus a Code Owner review.
+
+**Why:** An Approve always means "ready to merge," and every PR has exactly one named peer reviewer.
+**Note:** Teammate approvals on PR #2, #7, and #8 were given before this decision and count as Level 2 reviews.
+
+---
+
 ## D-005: Squash merge only, one Jira issue per PR
-- **Date:** 2026-11-16 · **Status:** Proposed · **Owner:** Sihoon (Collaborator) · **Jira:** SCRUM-39
+- **Date:** 2026-11-16 · **Status:** Proposed; the approval count is superseded by D-006 · **Owner:** Sihoon (Collaborator) · **Jira:** SCRUM-39
 
 **Context:** `main` has no protection, and 10 PRs are waiting at the same time.
 **Decision:** Allow only squash merge, delete branches automatically, and require 2 approvals plus Code Owner review.
@@ -36,6 +51,8 @@ Status values: Proposed → Accepted / Rejected → Superseded by D-xxx.
 
 ## D-002: 3-level review process
 - **Date:** 2026-11-16 · **Status:** Accepted · **Owner:** Chanyoung (TL)
+
+**Status note:** The approval rule is superseded by [D-006](#d-006-only-the-tl-or-the-collaborator-approves-prs).
 
 **Decision:** Level 1 is Push & PR (author). Level 2 is a peer review by a teammate who isn't the author, the TL, or the Collaborator. Level 3 is the last review and merge by **one** of the TL or the Collaborator.
 

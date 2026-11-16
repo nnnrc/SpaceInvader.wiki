@@ -17,10 +17,12 @@ Use the checklist for your level. Copy it into your review comment, or check it 
 - [ ] Nothing unrelated changed, such as formatting-only diffs or local files.
 - [ ] Tests cover the new logic, or the PR explains why a test isn't possible.
 - [ ] I left at least one meaningful comment, and optional remarks start with `nit:`.
+- [ ] I submitted the review as **Comment** or **Request changes**. I did **not** click Approve.
+- [ ] When everything is fine (after any fixes), my last review ends with `Level 2: OK`.
 
 ## Level 3: TL or Collaborator (last review)
-- [ ] A Level 2 approval exists, and all conversations are resolved.
+- [ ] The Level 2 reviewer posted `Level 2: OK`, and all conversations are resolved.
 - [ ] No other open PR conflicts with this one, or the merge order is agreed.
 - [ ] Shared files (`engine/Core`, `screen/GameScreen`, build files, CI) are safe (Collaborator).
 - [ ] The Jira issue has its priority, estimate, and logged hours (TL).
-- [ ] Squash merge with a clean title, and the branch is deleted.
+- [ ] **Approve**, then squash merge with a clean title, and delete the branch.

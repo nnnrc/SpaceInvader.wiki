@@ -23,7 +23,7 @@ Owns **the code side of the project**.
 Own **the work itself**.
 - Carry out code tasks from Jira: implement, fix, test.
 - Push a branch and open a PR (**Level 1**).
-- Review each other's PRs (**Level 2**).
+- Review each other's PRs (**Level 2**). Teammates never click **Approve**.
 - Keep their Jira issues up to date and log actual hours.
 
 | Teammate | GitHub |
@@ -43,8 +43,8 @@ The TL and the Collaborator don't take code tasks. All implementation is done by
 | Level | Who | What | Done when |
 | --- | --- | --- | --- |
 | 1. Push & PR | Teammate (author) | Branch `feature/SCRUM-n-…`, open a PR with the template filled in | CI is green and a Level 2 reviewer is requested |
-| 2. Peer review | Any teammate except the author, TL, and Collaborator | Review the code and run the game, then approve or request changes | One teammate approved and all comments are resolved |
-| 3. Last review & file management | **One** of the TL or the Collaborator | Final check, squash merge, branch deletion, resolving cross-PR conflicts | Merged, and the Jira issue moves to Done |
+| 2. Peer review | The teammate assigned by the TL (not the author, TL, or Collaborator) | Review the code and run the game, then submit **Comment** or **Request changes**. **Never Approve.** | The reviewer posted `Level 2: OK` and all comments are resolved |
+| 3. Last review & file management | **One** of the TL or the Collaborator | Final check, then **Approve** and squash merge, delete the branch, resolve cross-PR conflicts | Approved and merged, and the Jira issue moves to Done |
 
 ### Who takes Level 3
 | PR touches | Level 3 reviewer |
@@ -55,9 +55,10 @@ The TL and the Collaborator don't take code tasks. All implementation is done by
 The Level 3 reviewer reacts with 👀 on the PR when they start, so the same PR isn't reviewed twice. If the assigned person is unavailable for more than 24 h, the other one takes over.
 
 ### Rules
-- Do not request a Level 3 review before Level 2 approval.
+- **Only the TL or the Collaborator clicks Approve**, at Level 3, right before merging. Teammates use Comment or Request changes.
+- A Level 2 review ends with the line `Level 2: OK` once everything looks good. Level 3 starts only after that line.
 - Level 3 needs only **one** approval: from the TL **or** the Collaborator, not both.
-- Level 2 reviewers rotate, so that every teammate reviews in each sprint.
+- The TL assigns Level 2 reviewers, so no PR is skipped and nobody has to guess what to review. Every teammate reviews in each sprint.
 - Only the TL or the Collaborator merges into `main`.
 
 ## Responsibility matrix
