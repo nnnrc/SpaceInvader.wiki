@@ -13,14 +13,5 @@
 - [Slack Guide](Slack-Guide)
 - [Setup](Setup)
 
-**Records**
-- [Sprint Log](Sprint-Log)
-- [Weekly Updates](Weekly-Updates)
-- [Metrics](Metrics)
-- [Test Records](Test-Records)
-- [Decision Log](Decision-Log)
-- [Risk Register](Risk-Register)
-- [Meeting Notes](Meeting-Notes)
-
 **Final**
 - [Final Presentation Evidence](Final-Presentation-Evidence)
