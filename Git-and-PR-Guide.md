@@ -24,7 +24,7 @@ See [Roles & Ownership](Roles-and-Ownership#3-level-process) for the full rules.
 | --- | --- | --- |
 | 1. Push & PR | Author (teammate) | Open the PR, make sure CI is green, and request one Level 2 reviewer |
 | 2. Peer review | Any teammate except the author, TL, and Collaborator | Review the code and run the game, then submit **Comment** or **Request changes** and end with `Level 2: OK`. **Never Approve.** |
-| 3. Last review | **One** of the TL or the Collaborator | Final check, then **Approve** and squash merge |
+| 3. Last review | **One** of the TL or the Collaborator | Final check, then **Approve** and merge |
 
 - Level 3 starts only after the Level 2 reviewer posts `Level 2: OK`. Shared files or code structure go to the Collaborator, and everything else goes to the TL.
 - Give the first review within 24 h (within 2 h for P1).
@@ -34,7 +34,7 @@ See [Roles & Ownership](Roles-and-Ownership#3-level-process) for the full rules.
 
 ## Merge
 - **Only the TL or the Collaborator merges** into `main`, as part of Level 3.
-- Use **squash merge** only, and delete the branch after merging.
+- Use **Create a merge commit** only. Do not squash or rebase, so every commit of the PR stays in the history. Delete the branch after merging.
 - To resolve conflicts, the author merges `main` into their branch, builds, runs the game, and then pushes. The Collaborator coordinates conflicts between several PRs.
 
 ## Branch protection settings (Collaborator)

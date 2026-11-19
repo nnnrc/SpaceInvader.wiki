@@ -43,7 +43,7 @@ The TL and the Collaborator don't take code tasks. All implementation is done by
 | --- | --- | --- | --- |
 | 1. Push & PR | Teammate (author) | Branch `feature/SCRUM-n-…`, open a PR with the template filled in | CI is green and a Level 2 reviewer is requested |
 | 2. Peer review | Any teammate except the author, TL, and Collaborator | Review the code and run the game, then submit **Comment** or **Request changes**. **Never Approve.** | The reviewer posted `Level 2: OK` and all comments are resolved |
-| 3. Last review & file management | **One** of the TL or the Collaborator | Final check, then **Approve** and squash merge, delete the branch, resolve cross-PR conflicts | Approved and merged, and the Jira issue moves to Done |
+| 3. Last review & file management | **One** of the TL or the Collaborator | Final check, then **Approve** and merge (merge commit), delete the branch, resolve cross-PR conflicts | Approved and merged, and the Jira issue moves to Done |
 
 ### Who takes Level 3
 | PR touches | Level 3 reviewer |

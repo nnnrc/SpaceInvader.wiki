@@ -25,4 +25,4 @@ Use the checklist for your level. Copy it into your review comment, or check it 
 - [ ] No other open PR conflicts with this one, or the merge order is agreed.
 - [ ] Shared files (`engine/Core`, `screen/GameScreen`, build files, CI) are safe (Collaborator).
 - [ ] The Jira issue has its priority, estimate, and logged hours (TL).
-- [ ] **Approve**, then squash merge with a clean title, and delete the branch.
+- [ ] **Approve**, then merge with **Create a merge commit**, and delete the branch.
