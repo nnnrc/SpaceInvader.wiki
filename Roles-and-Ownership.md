@@ -22,7 +22,7 @@ Owns **the code side of the project**.
 Own **the work itself**.
 - Carry out code tasks from Jira: implement, fix, test.
 - Push a branch and open a PR (**Level 1**).
-- Review each other's PRs (**Level 2**). Teammates never click **Approve**.
+- Review each other's PRs (**Level 2**) and **Approve** them when they are ready.
 - Keep their Jira issues up to date and log actual hours.
 
 | Teammate | GitHub |
@@ -42,16 +42,16 @@ The TL and the Collaborator don't take code tasks. All implementation is done by
 | Level | Who | What | Done when |
 | --- | --- | --- | --- |
 | 1. Push & PR | Teammate (author) | Branch `feature/SCRUM-n-…`, open a PR with the template filled in | CI is green and the PR is ready for a Level 2 review |
-| 2. Peer review | Any teammate except the author, TL, and Collaborator | Review the code and run the game, then submit **Comment** or **Request changes**. **Never Approve.** | The reviewer posted `Level 2: OK` and all comments are resolved |
+| 2. Peer review | Any teammate except the author, TL, and Collaborator | Review the code and run the game, then submit **Approve** with `Level 2: OK`, or **Request changes** if something must be fixed | The reviewer approved with `Level 2: OK` and all comments are resolved |
 | 3. Last review & file management | **One** of the TL or the Collaborator | Final check, then **Approve** and merge (merge commit), delete the branch, resolve cross-PR conflicts | Approved and merged, and the Jira issue moves to Done |
 
 ### Who takes Level 3
 Either the TL or the Collaborator can take Level 3 for any PR, whichever is available first. It doesn't depend on which files the PR changes. If a PR changes shared files (`engine/Core`, `screen/GameScreen`, `build.gradle`, `.github/`), the Level 3 reviewer checks them with extra care.
 
 ### Rules
-- **Only the TL or the Collaborator clicks Approve**, at Level 3, right before merging. Teammates use Comment or Request changes.
-- A Level 2 review ends with the line `Level 2: OK` once everything looks good. Level 3 starts only after that line.
-- Level 3 needs only **one** approval: from the TL **or** the Collaborator, not both.
+- Every PR needs **two approvals**: the Level 2 reviewer approves first, then the TL or the Collaborator approves at Level 3, right before merging.
+- A Level 2 approval ends with the line `Level 2: OK`. Level 3 starts only after that approval.
+- Level 3 needs only **one** of the TL **or** the Collaborator, not both.
 - Any teammate (not the author, TL, or Collaborator) can take a Level 2 review.
 - Try to spread reviews, so that every teammate reviews at least once each sprint.
 - Only the TL or the Collaborator merges into `main`.
