@@ -41,17 +41,12 @@ The TL and the Collaborator don't take code tasks. All implementation is done by
 
 | Level | Who | What | Done when |
 | --- | --- | --- | --- |
-| 1. Push & PR | Teammate (author) | Branch `feature/SCRUM-n-…`, open a PR with the template filled in | CI is green and a Level 2 reviewer is requested |
+| 1. Push & PR | Teammate (author) | Branch `feature/SCRUM-n-…`, open a PR with the template filled in | CI is green and the PR is ready for a Level 2 review |
 | 2. Peer review | Any teammate except the author, TL, and Collaborator | Review the code and run the game, then submit **Comment** or **Request changes**. **Never Approve.** | The reviewer posted `Level 2: OK` and all comments are resolved |
 | 3. Last review & file management | **One** of the TL or the Collaborator | Final check, then **Approve** and merge (merge commit), delete the branch, resolve cross-PR conflicts | Approved and merged, and the Jira issue moves to Done |
 
 ### Who takes Level 3
-| PR touches | Level 3 reviewer |
-| --- | --- |
-| Shared files (`engine/Core`, `screen/GameScreen`, `build.gradle`, `.github/`) or code structure | Collaborator (Sihoon) |
-| Anything else | TL (Chanyoung) |
-
-If the Level 3 reviewer for a PR is unavailable for more than 24 h, the other one takes over.
+Either the TL or the Collaborator can take Level 3 for any PR, whichever is available first. It doesn't depend on which files the PR changes. If a PR changes shared files (`engine/Core`, `screen/GameScreen`, `build.gradle`, `.github/`), the Level 3 reviewer checks them with extra care.
 
 ### Rules
 - **Only the TL or the Collaborator clicks Approve**, at Level 3, right before merging. Teammates use Comment or Request changes.
@@ -69,6 +64,6 @@ If the Level 3 reviewer for a PR is unavailable for more than 24 h, the other on
 | Splitting features into code tasks, estimates | Reviews | **Leads** | Propose |
 | Implementation and tests | — | — | **Do** |
 | Level 2 review | — | — | **Do** |
-| Level 3 review and merge | **Does** (non-shared files) | **Does** (shared files, structure) | — |
+| Level 3 review and merge | **Does** (any PR) | **Does** (any PR) | — |
 | Collaboration rules and Wiki | **Owns** | Contributes | Follow |
 | Repository settings and CI | Approves | **Owns** | — |

@@ -23,7 +23,7 @@ Use the checklist for your level. Copy it into your review comment, or check it 
 ## Level 3: TL or Collaborator (last review)
 - [ ] The Level 2 reviewer posted `Level 2: OK`, and all conversations are resolved.
 - [ ] No other open PR conflicts with this one, or the merge order is agreed.
-- [ ] Shared files (`engine/Core`, `screen/GameScreen`, build files, CI) are safe (Collaborator).
+- [ ] Shared files (`engine/Core`, `screen/GameScreen`, build files, CI) are safe, if the PR changes them.
 - [ ] The Jira issue has its priority, estimate, and logged hours (TL).
 - [ ] **Approve**, then merge with **Create a merge commit**, and delete the branch.
 
