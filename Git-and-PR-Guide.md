@@ -29,6 +29,7 @@ See [Roles & Ownership](Roles-and-Ownership#3-level-process) for the full rules.
 - Level 3 starts only after the Level 2 reviewer posts `Level 2: OK`. Shared files or code structure go to the Collaborator, and everything else goes to the TL.
 - Give the first review within 24 h (within 2 h for P1).
 - Every review includes at least one meaningful comment. Prefix optional style remarks with `nit:`.
+- Write each review with the Level 2 or Level 3 template in [Review Checklist](Review-Checklist#review-templates).
 - **Only the TL or the Collaborator clicks Approve.** If a teammate approves by mistake, the TL counts it as a Level 2 review only, never as the final approval.
 - Resolve all conversations before merging. A "Changes requested" review blocks Level 3 until the reviewer checks the fix and posts `Level 2: OK`.
 
