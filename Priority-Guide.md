@@ -25,7 +25,7 @@ Answer these questions in order. Stop at the first "yes."
 - Only the TL can **raise an issue to P1**, but anyone may report a suspected P1 in `#dev-alerts`.
 - Work on P4 or P5 issues only after your P1–P3 issues are done or blocked.
 - Review **all open P4/P5 issues** at each planning. Close stale ones or promote them.
-- When a PR fixes a P1 or P2 issue, add the matching label (`P1`, `P2`) so reviewers handle it first.
+- Every PR states its priority in the PR template, and the Jira key links it to the issue. When a PR fixes a P1 issue, post it in `#pr-review` so reviewers handle it first. GitHub labels are not used for priority.
 
 ## Bug severity mapping
 | Bug symptom | Default priority |

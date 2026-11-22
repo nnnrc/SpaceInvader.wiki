@@ -15,7 +15,7 @@
 2. Use the title format `<type>: <summary> (SCRUM-<number>)`.
 3. Fill in the PR template: Jira link, priority, what changed, how you tested, and screenshots for screen changes.
 4. Keep each PR to one issue and about 300 changed lines or fewer.
-5. Add the label `P1` or `P2` when it applies, so reviewers handle it first.
+5. Write the priority (P1–P5) in the PR template. For a P1 PR, also post the link in `#pr-review` so reviewers handle it first. We don't use GitHub labels for priority.
 
 ## Review: 3-level process
 See [Roles & Ownership](Roles-and-Ownership#3-level-process) for the full rules.
