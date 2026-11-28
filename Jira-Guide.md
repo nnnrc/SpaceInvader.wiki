@@ -32,9 +32,23 @@ Every issue needs these fields before it enters a sprint:
 ## Workflow
 `To Do (해야 할 일) → In Progress (진행 중) → In Review (검토) → Done (완료)`
 - **In Progress**: you created the branch.
-- **In Review**: the PR is open (moved automatically when the branch and PR contain the key).
+- **In Review**: the PR is open.
 - **Done**: the PR is merged **and** the [Definition of Done](Definition-of-Done) is met.
 - **Log actual time** on every Done issue, even if the estimate was wrong.
+
+### Automatic status changes
+Jira moves the issue for you when GitHub events happen (Space settings → Automation, set up in SCRUM-48). You don't need to drag the card.
+
+| GitHub event | Only if the issue is in | Jira moves it to |
+| --- | --- | --- |
+| Branch created | 해야 할 일 | 진행 중 |
+| Pull request opened | 해야 할 일 or 진행 중 | 검토 |
+| Pull request merged | 해야 할 일, 진행 중, or 검토 | 완료 |
+| Pull request closed without merge | 검토 | 해야 할 일 |
+
+- The rules find the issue through its key, so **put `SCRUM-n` in the branch name and the PR title** (for example `feat/SCRUM-12-korean-name` and `feat: … (SCRUM-12)`). Without the key, nothing moves.
+- The change can take up to a minute. It shows as "Automation for Jira" in the issue history.
+- If an issue ends up in the wrong status, move it by hand and tell the TL.
 
 ## Useful filters
 | Filter | JQL |
