@@ -48,6 +48,14 @@ See [Roles & Ownership](Roles-and-Ownership#3-level-process) for the full rules.
 - Require conversation resolution.
 - Block force pushes and deletions.
 
+### Release integration PRs
+
+- No separate Jira issue is required.
+- Reference all related hotfix issues in the PR description.
+- The standard PR title format and single-issue restriction
+  do not apply.
+- Follow the standard 3-level PR review process.
+
 > Code Owner review means one of the two approvals must come from the TL or the Maintainer. GitHub doesn't check the order (Level 2 first, then Level 3), and on a personal-account repository it can't restrict who presses Merge. Both are team rules.
 >
 > Because stale approvals are dismissed, a push after the Level 2 approval removes it. The Level 2 reviewer then checks the new commits and approves again.
