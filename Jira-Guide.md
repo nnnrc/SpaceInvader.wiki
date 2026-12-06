@@ -29,6 +29,16 @@ Every issue needs these fields before it enters a sprint:
 - Members may pick P3–P5 issues from the sprint backlog themselves, within the limit of two issues In Progress.
 - If you can't finish an issue, unassign yourself and comment why. Don't leave it silently.
 
+## Hotfix management
+
+- Create hotfix issues using the Bug issue type.
+- Apply the `hotfix` label.
+- Specify the affected version and target fix version.
+- The TL confirms the priority and assigns the issue immediately.
+- Hotfixes may be handled outside the sprint.
+- The usual workflow, estimation, time logging, and review requirements still apply.
+- Any disruption to the current sprint must be communicated to the team.
+
 ## Workflow
 `To Do (해야 할 일) → In Progress (진행 중) → In Review (검토) → Done (완료)`
 - **In Progress**: you created the branch.
