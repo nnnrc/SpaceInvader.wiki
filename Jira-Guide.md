@@ -31,9 +31,10 @@ Every issue needs these fields before it enters a sprint:
 
 ## Hotfix management
 
-- Create hotfix issues using the Bug issue type.
+- Create hotfix issues as a Task (작업). Our project has no Bug type.
 - Apply the `hotfix` label.
-- Specify the affected version and target fix version.
+- Write the affected version in the description, and set **Fix versions** to the hotfix version.
+- See [Hotfix releases](Release-and-Versioning#hotfix-releases) for the branch and release steps.
 - The TL confirms the priority and assigns the issue immediately.
 - Hotfixes may be handled outside the sprint.
 - The usual workflow, estimation, time logging, and review requirements still apply.

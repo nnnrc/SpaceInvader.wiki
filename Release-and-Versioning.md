@@ -31,9 +31,9 @@ Before a release, we can publish a **beta** so the team can test it first. A bet
 
 - Each release has a Git tag named `v` plus the version, for example **`v1.2.0`** or **`v1.2.0-beta`**. The `v` is only in the tag. Everywhere else, write the version without it.
 - Use only `vMAJOR.MINOR.PATCH` or `vMAJOR.MINOR.PATCH-beta[.N]`. Don't use other suffixes.
-- Tag a commit on **`main`** only, after its CI is green. Never tag a commit on a feature branch.
+- Tag a commit on **`main`**, or for a hotfix on its `release/vX.Y.Z` branch (see [Hotfix releases](#hotfix-releases)), after its CI is green. Never tag a commit on a feature or hotfix branch.
 - Only the **TL or the Maintainer** creates tags, the same people who merge into `main`.
-- A published tag never moves and is never reused. If a published release has a problem, fix it through a normal PR and release the next PATCH version.
+- A published tag never moves and is never reused. If a published release has a problem, release the next PATCH version, as a [hotfix](#hotfix-releases) if it can't wait.
 
 ## What happens automatically
 
@@ -78,20 +78,28 @@ If something is wrong before you publish, delete the draft and the tag (`git pus
 
 ## Hotfix releases
 
-A hotfix is an urgent bug fix for an already published release. Hotfixes may be handled outside the current sprint.
+A hotfix is an urgent bug fix for a published release that can't wait for the next planned release. Hotfixes may be handled outside the current sprint. A hotfix release increases only PATCH.
 
-- Create a Jira Bug with the `hotfix` label and specify the affected version and target fix version.
-- If `main` contains unreleased changes, the TL or the Maintainer creates a temporary release branch from the affected release tag.
-- Create a hotfix branch from the release branch and follow the usual 3-level PR review process.
-- Do not include unrelated changes or new features in a hotfix release.
-- After CI passes, the TL or the Maintainer creates and pushes the new release tag.
-- Verify the generated draft release and publish it using the usual release procedure.
-- Ensure the fix is also integrated into `main` through a reviewed PR.
-- Delete the temporary release branch after the fix has been released and integrated.
+**Which way to go**
+- If `main` has changes that aren't released yet, use a release branch, so the hotfix release contains only the fix.
+- If `main` has nothing new since the last release, fix the bug through a normal `fix/` PR into `main` and tag `main`.
 
-If `main` does not contain unreleased changes, the hotfix may follow the normal PR and release process directly through `main`.
+**Steps** (example: fixing `v1.0.0` with `v1.0.1`)
+1. **Jira:** Create a Task (작업) with the `hotfix` label. Write the affected version (`1.0.0`) in the description, and set **Fix versions** to `1.0.1`. The TL confirms the priority (usually P1 or P2) and assigns the issue right away.
+2. **Release branch:** The TL or the Maintainer creates `release/v1.0.1` from the `v1.0.0` tag. The branch is named after the **new** version.
+   ```bash
+   git fetch --tags
+   git switch -c release/v1.0.1 v1.0.0
+   git push -u origin release/v1.0.1
+   ```
+3. **Hotfix branch:** Create `hotfix/SCRUM-72-fix-exit` from `release/v1.0.1`. Commits and the PR title use the `fix` type, for example `fix: prevent the Exit option from being clipped (SCRUM-72)`.
+4. **Hotfix PR:** Open the PR into `release/v1.0.1`, not `main`, and follow the usual 3-level review. Include only the fix, with no unrelated changes or new features.
+5. **Tag and publish:** After the merge, the TL or the Maintainer tags the merge commit on `release/v1.0.1` as `v1.0.1`. Check and publish the draft with the usual [release steps](#how-to-release).
+6. **Bring the fix to `main`:** Open a [release integration PR](Git-and-PR-Guide#release-integration-prs) from `release/v1.0.1` into `main`. If it conflicts, merge `main` into the release branch first. Merge it with **Create a merge commit**, so the `v1.0.1` tag stays in the history of `main`.
+7. **Clean up:** Delete `release/v1.0.1`. The `v1.0.1` tag keeps that point in history.
 
-Published release tags must never be modified, deleted, or reused.
+- Jira moves the hotfix issue to Done when the hotfix PR merges into the release branch. The hotfix is finished only after step 6, so the TL checks that the integration PR is merged too.
+- Published release tags must never be modified, deleted, or reused.
 
 ## Release notes template
 
