@@ -12,6 +12,7 @@
 - [Jira Guide](Jira-Guide)
 - [Slack Guide](Slack-Guide)
 - [Setup](Setup)
+- [Release & Versioning](Release-and-Versioning)
 
 **Final**
 - [Final Presentation Evidence](Final-Presentation-Evidence)
