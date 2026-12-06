@@ -5,6 +5,9 @@
 - Create one short-lived branch per Jira issue from the latest `main`:
   `<type>/SCRUM-<number>-<short-name>`, for example `feat/SCRUM-12-bgm-crossfade` or `fix/SCRUM-31-sfx-null-clip`.
 - Types: `feat`, `fix`, `test`, `docs`, `refactor`, `ci`, `chore`.
+- For hotfix releases, create a temporary release branch named `release/vX.Y.Z` from the affected release tag.
+- Create one hotfix branch per Jira issue using `hotfix/SCRUM-<number>-<short-name>`.
+- Hotfix PRs target the corresponding release branch when `main` contains unreleased changes.
 
 ## Commits
 - Use the format `<type>(<scope>): <summary> [SCRUM-<number>]`, for example `fix(audio): stop BGM on game over [SCRUM-31]`.
