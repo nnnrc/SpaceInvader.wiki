@@ -14,10 +14,10 @@ This page lists the rules every member agreed to follow. To change a rule, propo
 | --- | --- | --- |
 | Sprint goal, sprint scope, final priority | TL (Chanyoung Lee) | At planning |
 | Issue priority (first assignment) | Reporter proposes, then the TL confirms | Within 24 h |
-| Issue assignment | TL (Collaborator advises on code tasks) | At planning |
-| Splitting features into code tasks, estimates | Collaborator (Sihoon Kim), reviewed by the TL | At planning |
-| Technical design and shared files (`engine/Core`, `screen/GameScreen`, build files, CI) | Collaborator | Within the PR |
-| Merging into `main` | TL or Collaborator (Level 3) | Within the PR |
+| Issue assignment | TL (Maintainer advises on code tasks) | At planning |
+| Splitting features into code tasks, estimates | Maintainer (Sihoon Kim), reviewed by the TL | At planning |
+| Technical design and shared files (`engine/Core`, `screen/GameScreen`, build files, CI) | Maintainer | Within the PR |
+| Merging into `main` | TL or Maintainer (Level 3) | Within the PR |
 | Rule changes | The team at the retrospective, then the TL updates the wiki | Weekly |
 
 See [Roles & Ownership](Roles-and-Ownership) for each role and the 3-level review process.
@@ -32,7 +32,7 @@ Raise disagreements in `#team-general`. If the team doesn't reach agreement with
 | Class day | Sprint review (demo), retrospective (one improvement), planning (goal, scope, estimates) | In class + Jira |
 | Class day + 1 | TL posts the sprint goal and assignments | `#announcements` |
 | Daily (async) | Standup: *Yesterday / Today / Blocked* | `#standup` thread |
-| Mid-sprint | P1/P2 check: the TL and the Collaborator review every open P1/P2 issue | `#dev` |
+| Mid-sprint | P1/P2 check: the TL and the Maintainer review every open P1/P2 issue | `#dev` |
 | 2 days before class, 22:00 | Last time to open PRs for this sprint | GitHub |
 | 1 day before class, 22:00 | Reviews and merges done, actual hours logged | GitHub + Jira |
 

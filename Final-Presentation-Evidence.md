@@ -18,7 +18,7 @@ A nine-person team can ship many small changes safely when **every issue has a c
 | Who | Keep this | Where |
 | --- | --- | --- |
 | TL | Sprint goals, priority changes, rule changes | Jira, Slack `#announcements`, this wiki |
-| Collaborator | Merge order, conflict resolutions, repository settings | GitHub PR comments |
+| Maintainer | Merge order, conflict resolutions, repository settings | GitHub PR comments |
 | Teammates | Estimates, logged hours, review comments, tests | Jira issues, GitHub PRs |
 
 ## Dates

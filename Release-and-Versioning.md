@@ -32,7 +32,7 @@ Before a release, we can publish a **beta** so the team can test it first. A bet
 - Each release has a Git tag named `v` plus the version, for example **`v1.2.0`** or **`v1.2.0-beta`**. The `v` is only in the tag. Everywhere else, write the version without it.
 - Use only `vMAJOR.MINOR.PATCH` or `vMAJOR.MINOR.PATCH-beta[.N]`. Don't use other suffixes.
 - Tag a commit on **`main`** only, after its CI is green. Never tag a commit on a feature branch.
-- Only the **TL or the Collaborator** creates tags, the same people who merge into `main`.
+- Only the **TL or the Maintainer** creates tags, the same people who merge into `main`.
 - A published tag never moves and is never reused. If a published release has a problem, fix it through a normal PR and release the next PATCH version.
 
 ## What happens automatically
@@ -43,11 +43,11 @@ Pushing a `v*` tag starts the **CD - Release** workflow in GitHub Actions ([`.gi
 2. Renames the game JAR to `SpaceInvaders-v<version>.jar`.
 3. Creates a **draft** GitHub Release with the JAR attached and notes generated from the merged PRs.
 
-The draft is not public until the TL or the Collaborator publishes it. If the build fails, no release is created.
+The draft is not public until the TL or the Maintainer publishes it. If the build fails, no release is created.
 
 ## How to release
 
-The TL or the Collaborator follows these steps.
+The TL or the Maintainer follows these steps.
 
 **1. Prepare**
 - Create a Jira issue `Release vX.Y.Z`, and set the version on the issues it includes (Jira **Fix version**).

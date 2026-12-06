@@ -23,28 +23,28 @@ See [Roles & Ownership](Roles-and-Ownership#3-level-process) for the full rules.
 | Level | Who | Action |
 | --- | --- | --- |
 | 1. Push & PR | Author (teammate) | Open the PR and make sure CI is green. Any teammate can then take the Level 2 review |
-| 2. Peer review | Any teammate except the author, TL, and Collaborator | Review the code and run the game, then submit **Approve** and end with `Level 2: OK`, or **Request changes** if something must be fixed |
-| 3. Last review | **One** of the TL or the Collaborator | Final check, then **Approve** and merge |
+| 2. Peer review | Any teammate except the author, TL, and Maintainer | Review the code and run the game, then submit **Approve** and end with `Level 2: OK`, or **Request changes** if something must be fixed |
+| 3. Last review | **One** of the TL or the Maintainer | Final check, then **Approve** and merge |
 
-- Level 3 starts only after the Level 2 reviewer approves with `Level 2: OK`. Either the TL or the Collaborator can take Level 3 for any PR.
+- Level 3 starts only after the Level 2 reviewer approves with `Level 2: OK`. Either the TL or the Maintainer can take Level 3 for any PR.
 - Give the first review within 24 h (within 2 h for P1).
 - Every review includes at least one meaningful comment. Prefix optional style remarks with `nit:`.
 - Write each review with the Level 2 or Level 3 template in [Review Checklist](Review-Checklist#review-templates).
-- Every PR needs **two approvals** before merging: one from the Level 2 reviewer (a teammate) and one from the Level 3 reviewer (the TL or the Collaborator).
+- Every PR needs **two approvals** before merging: one from the Level 2 reviewer (a teammate) and one from the Level 3 reviewer (the TL or the Maintainer).
 - Resolve all conversations before merging. A "Changes requested" review blocks Level 3 until the reviewer checks the fix and approves with `Level 2: OK`.
 
 ## Merge
-- **Only the TL or the Collaborator merges** into `main`, as part of Level 3.
+- **Only the TL or the Maintainer merges** into `main`, as part of Level 3.
 - Use **Create a merge commit** only. Do not squash or rebase, so every commit of the PR stays in the history. Delete the branch after merging.
-- To resolve conflicts, the author merges `main` into their branch, builds, runs the game, and then pushes. The Collaborator coordinates conflicts between several PRs.
+- To resolve conflicts, the author merges `main` into their branch, builds, runs the game, and then pushes. The Maintainer coordinates conflicts between several PRs.
 
-## Branch protection settings (Collaborator)
+## Branch protection settings (Maintainer)
 - Require a pull request with **2 approvals** (Level 2 and Level 3), and dismiss stale approvals on new commits.
 - Require review from Code Owners. `.github/CODEOWNERS` contains `* @leechanyoung0710 @nnnrc`.
 - Require the `Java 17 Gradle build` status checks to pass.
 - Require conversation resolution.
 - Block force pushes and deletions.
 
-> Code Owner review means one of the two approvals must come from the TL or the Collaborator. GitHub doesn't check the order (Level 2 first, then Level 3), and on a personal-account repository it can't restrict who presses Merge. Both are team rules.
+> Code Owner review means one of the two approvals must come from the TL or the Maintainer. GitHub doesn't check the order (Level 2 first, then Level 3), and on a personal-account repository it can't restrict who presses Merge. Both are team rules.
 >
 > Because stale approvals are dismissed, a push after the Level 2 approval removes it. The Level 2 reviewer then checks the new commits and approves again.

@@ -20,7 +20,7 @@ Use the checklist for your level. Copy it into your review comment, or check it 
 - [ ] I submitted the review as **Approve** when everything is fine, or as **Request changes** when something must be fixed.
 - [ ] My approval ends with `Level 2: OK`.
 
-## Level 3: TL or Collaborator (last review)
+## Level 3: TL or Maintainer (last review)
 - [ ] The Level 2 reviewer approved with `Level 2: OK`, and all conversations are resolved.
 - [ ] No other open PR conflicts with this one, or the merge order is agreed.
 - [ ] Shared files (`engine/Core`, `screen/GameScreen`, build files, CI) are safe, if the PR changes them.
@@ -56,7 +56,7 @@ Level 2: OK
 - Approve with `Level 2: OK` only when there are no open requests. If you have requests, submit **Request changes** without that line. After the author fixes them, check again and approve with `Level 2: OK`.
 - If the author pushes new commits after your approval, GitHub dismisses it. Check the new commits and approve again.
 
-### Level 3 template (TL or Collaborator)
+### Level 3 template (TL or Maintainer)
 How to submit: **Files changed → Review changes → Approve**. Don't post it as a plain PR comment, because then GitHub records no approval.
 
 ```markdown
