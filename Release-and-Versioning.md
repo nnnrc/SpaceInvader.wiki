@@ -76,6 +76,23 @@ git push origin v1.2.0
 
 If something is wrong before you publish, delete the draft and the tag (`git push --delete origin v1.2.0`), fix the problem through a PR, and start again from step 2. After publishing, never delete or move the tag. Release the next PATCH version instead.
 
+## Hotfix releases
+
+A hotfix is an urgent bug fix for an already published release. Hotfixes may be handled outside the current sprint.
+
+- Create a Jira Bug with the `hotfix` label and specify the affected version and target fix version.
+- If `main` contains unreleased changes, the TL or the Maintainer creates a temporary release branch from the affected release tag.
+- Create a hotfix branch from the release branch and follow the usual 3-level PR review process.
+- Do not include unrelated changes or new features in a hotfix release.
+- After CI passes, the TL or the Maintainer creates and pushes the new release tag.
+- Verify the generated draft release and publish it using the usual release procedure.
+- Ensure the fix is also integrated into `main` through a reviewed PR.
+- Delete the temporary release branch after the fix has been released and integrated.
+
+If `main` does not contain unreleased changes, the hotfix may follow the normal PR and release process directly through `main`.
+
+Published release tags must never be modified, deleted, or reused.
+
 ## Release notes template
 
 ```markdown
